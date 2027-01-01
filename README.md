@@ -131,3 +131,9 @@ flowchart TD
     style J fill:#FFCDD2,stroke:#C62828,color:#000
     style K fill:#FFCDD2,stroke:#C62828,color:#000
 ```
+
+## 7. Project Working Animation
+
+![Smart Home Project Working Animation](Images/project-working.gif)
+
+**Figure 2:** Animated demonstration of Bluetooth-based smart home appliance control.
