@@ -47,6 +47,12 @@ This project demonstrates the practical implementation of Embedded C programming
 
 ---
 
+## LPC21xx ARM7 Development Board
+
+![LPC21xx ARM7 Development Board](Images/lpc2129.webp.jpg)
+
+**Figure 1:** LPC21xx ARM7 Development Board used for project implementation.
+
 ## 4. Software Requirements
 
 - Embedded C Programming Language
