@@ -132,8 +132,3 @@ flowchart TD
     style K fill:#FFCDD2,stroke:#C62828,color:#000
 ```
 
-## 7. Project Working Animation
-
-![Project Working Animation](Images/project-working.gif)
-
-**Figure 2:** Animated demonstration of Bluetooth and manual control of home appliances using the LPC21xx ARM7 microcontroller.
