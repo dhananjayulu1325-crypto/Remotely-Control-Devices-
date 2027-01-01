@@ -134,6 +134,4 @@ flowchart TD
 
 ## 7. Project Working Animation
 
-![Smart Home Project Working Animation](Images/project-working.gif)
-
-**Figure 2:** Animated demonstration of Bluetooth-based smart home appliance control.
+![Project Working Animation](Images/project-working.gif)
